@@ -1,0 +1,111 @@
+/* Overall Page */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: #fff;
+  }
+  
+  /* Wrapper for Centering */
+  .contact-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  
+  /* Contact Card */
+  .contact-container {
+    background: #ffffff;
+    color: #333;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 420px;
+    width: 100%;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+  
+  h1 {
+    text-align: center;
+    color: #1a1a2e;
+  }
+  
+  .subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  /* Labels */
+  label {
+    font-weight: 600;
+    display: block;
+    margin-top: 10px;
+  }
+  
+  /* Inputs and Textarea */
+  input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease;
+  }
+  
+  input:focus, textarea:focus {
+    border-color: #0077cc;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 119, 204, 0.4);
+  }
+  
+  /* Button */
+  button {
+    width: 100%;
+    padding: 14px;
+    background: #0077cc;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  button:hover {
+    background: #005fa3;
+  }
+  
+  /* Error & Success Messages */
+  .error {
+    color: red;
+    font-size: 13px;
+  }
+  
+  .success {
+    color: green;
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  
+  /* Responsive */
+  @media (max-width: 480px) {
+    .contact-container {
+      padding: 20px;
+    }
+  }
+  
